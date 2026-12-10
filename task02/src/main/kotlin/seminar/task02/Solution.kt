@@ -13,5 +13,5 @@ fun validScores(raw: List<String>): List<Int> {
     val answer = raw
         .mapNotNull{it.trim().toIntOrNull()}
         .filter{it in 0..100}
-    return answer
+    return answer 
 }
